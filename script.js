@@ -78,7 +78,7 @@
       $("colgado").classList.add("baja");
       $("inicio").classList.add("bajado");
       $("regalo").style.visibility = "hidden";
-      $("pista").textContent = "Un pequeño regalo traido de tu buen amigable y negro Nico, traido por spiderman (de andrew, tocalo y valorame c:)";
+      $("pista").textContent = "Un pequeño regalo traido de tu buen amigable y negro amigo Nico, traido por spiderman (de andrew, tocalo y valorame c:)";
     }, 700);
   };
 
