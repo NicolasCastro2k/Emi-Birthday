@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz cumpleaños</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<section id="inicio" class="activa">
+  <h1>Tienes un regalo</h1>
+  <button id="regalo" class="dibujo" aria-label="Abrir regalo">
+    <svg viewBox="0 0 200 200">
+      <rect x="35" y="90" width="130" height="100" rx="6" fill="#e8628c"/>
+      <rect x="88" y="90" width="24" height="100" fill="#ffc94d"/>
+      <g id="tapa">
+        <rect x="25" y="65" width="150" height="32" rx="6" fill="#f07ca1"/>
+        <rect x="88" y="65" width="24" height="32" fill="#ffc94d"/>
+        <path d="M100 65C60 20 40 60 100 65C160 60 140 20 100 65Z" fill="#ffc94d"/>
+      </g>
+    </svg>
+  </button>
+  <p id="pista">Tócalo para abrirlo</p>
+</section>
+
+<button id="colgado" class="dibujo" aria-label="Abrir la carta">
+  <img src="spiderman.png" alt="Spider-Man colgando de cabeza">
+</button>
+
+<section id="carta">
+  <div class="hoja">
+    <h2 id="titulo"></h2>
+    <div id="texto"></div>
+  </div>
+  <button class="boton" id="continuar">Continuar</button>
+</section>
+
+<section id="recuerdos">
+  <h2>Nuestros momentos</h2>
+  <div class="fotos" id="fotos"></div>
+  <button class="boton" id="volver">Leer la carta otra vez</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
